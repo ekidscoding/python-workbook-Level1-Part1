@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175" font-family="'Source Code Pro', Consolas, 'Courier New', monospace">
+  <!-- indexes from the left -->
+  <g font-size="18" fill="#555" text-anchor="middle" dominant-baseline="middle">
+    <text x="55" y="28">0</text>
+    <text x="125" y="28">1</text>
+    <text x="195" y="28">2</text>
+    <text x="265" y="28">3</text>
+    <text x="335" y="28">4</text>
+    <text x="405" y="28">5</text>
+  </g>
+
+  <!-- cells -->
+  <g fill="#d6edc4" stroke="#5a7d3c" stroke-width="2">
+    <rect x="20" y="45" width="70" height="70"/>
+    <rect x="90" y="45" width="70" height="70"/>
+    <rect x="160" y="45" width="70" height="70"/>
+    <rect x="230" y="45" width="70" height="70"/>
+    <rect x="300" y="45" width="70" height="70"/>
+    <rect x="370" y="45" width="70" height="70"/>
+  </g>
+
+  <!-- characters -->
+  <g font-size="32" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="central">
+    <text x="55" y="80">P</text>
+    <text x="125" y="80">y</text>
+    <text x="195" y="80">t</text>
+    <text x="265" y="80">h</text>
+    <text x="335" y="80">o</text>
+    <text x="405" y="80">n</text>
+  </g>
+
+  <!-- indexes from the right -->
+  <g font-size="24" fill="#222" text-anchor="middle" dominant-baseline="middle">
+    <text x="55" y="148">-6</text>
+    <text x="125" y="148">-5</text>
+    <text x="195" y="148">-4</text>
+    <text x="265" y="148">-3</text>
+    <text x="335" y="148">-2</text>
+    <text x="405" y="148">-1</text>
+  </g>
+</svg>
