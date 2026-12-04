@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" font-family="'Source Code Pro', Consolas, 'Courier New', monospace">
+
+  <!-- ===== left: box (wrong) ===== -->
+  <text x="150" y="35" font-size="22" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="middle">коробка</text>
+  <!-- red cross -->
+  <line x1="214" y1="25" x2="232" y2="45" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="25" x2="214" y2="45" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- box opening (inside) -->
+  <polygon points="60,120 90,95 250,95 220,120" fill="#c9a06a" stroke="#9a6b2f" stroke-width="2"/>
+  <!-- value inside the box -->
+  <text x="155" y="104" font-size="24" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="central">2026</text>
+  <!-- side face -->
+  <polygon points="220,120 250,95 250,195 220,220" fill="#d9b37f" stroke="#9a6b2f" stroke-width="2"/>
+  <!-- front face with the name -->
+  <rect x="60" y="120" width="160" height="100" fill="#e8c99b" stroke="#9a6b2f" stroke-width="2"/>
+  <text x="140" y="170" font-size="26" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="central">year</text>
+
+  <!-- divider -->
+  <line x1="290" y1="15" x2="290" y2="235" stroke="#bbb" stroke-width="2" stroke-dasharray="6,6"/>
+
+  <!-- ===== right: sticker / tag (right) ===== -->
+  <text x="440" y="35" font-size="22" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="middle">наклейка</text>
+  <!-- green check -->
+  <polyline points="508,36 516,45 532,24" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- value -->
+  <rect x="450" y="120" width="120" height="70" fill="#d6edc4" stroke="#5a7d3c" stroke-width="2"/>
+  <text x="510" y="155" font-size="26" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="central">2026</text>
+
+  <!-- string tying the tag to the value -->
+  <path d="M407,155 C420,175 435,135 450,155" fill="none" stroke="#555" stroke-width="2"/>
+
+  <!-- tag with the name -->
+  <polygon points="315,135 395,135 415,155 395,175 315,175" fill="#fff3b0" stroke="#c9a400" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="403" cy="155" r="4" fill="#fff" stroke="#c9a400" stroke-width="2"/>
+  <text x="355" y="155" font-size="24" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="central">year</text>
+</svg>
