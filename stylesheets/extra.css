@@ -1,3 +1,7 @@
+/* Material loads Source Sans 3 only in weights 300/400/700; load the full
+   weight range so headings can step 800 > 700 > 600. @import must stay first. */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200..900&display=swap');
+
 /* .md-typeset {
   font-size: 1rem;
 } */
@@ -35,4 +39,24 @@
 
 .md-typeset code {
   font-size: 1em
+}
+
+/* Headings: Material uses thin (300) grey h1/h2 by default; make them bold,
+   full-color and step the weight down by level. */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h1 {
+  font-weight: 800;
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+}
+
+.md-typeset h3 {
+  font-weight: 600;
 }

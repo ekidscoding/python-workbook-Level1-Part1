@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" width="500" height="200" font-family="'Source Code Pro', Consolas, 'Courier New', monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5a7d3c"/>
+    </marker>
+  </defs>
+
+  <!-- where 0.1 really is -->
+  <text x="188" y="22" font-size="20" font-weight="bold" fill="#d9822b" text-anchor="middle" dominant-baseline="middle">0.1 точно тут</text>
+
+  <!-- ruler -->
+  <rect x="10" y="50" width="480" height="85" fill="#fff3c4" stroke="#b38f1d" stroke-width="2"/>
+
+  <!-- marks -->
+  <g stroke="#8a6d1f" stroke-width="2">
+    <line x1="50" y1="50" x2="50" y2="78"/>
+    <line x1="130" y1="50" x2="130" y2="78"/>
+    <line x1="290" y1="50" x2="290" y2="78"/>
+    <line x1="370" y1="50" x2="370" y2="78"/>
+    <line x1="450" y1="50" x2="450" y2="78"/>
+  </g>
+
+  <!-- the tiny error between 0.1 and the nearest mark -->
+  <rect x="188" y="86" width="22" height="42" fill="#f4c7c3"/>
+  <text x="178" y="108" font-size="15" fill="#b3261e" text-anchor="end" dominant-baseline="middle">крихітна похибка</text>
+
+  <!-- nearest mark, chosen by Python -->
+  <line x1="210" y1="50" x2="210" y2="135" stroke="#5a7d3c" stroke-width="4"/>
+
+  <!-- exact place of 0.1 -->
+  <line x1="188" y1="34" x2="188" y2="135" stroke="#d9822b" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- label for the nearest mark -->
+  <line x1="210" y1="165" x2="210" y2="140" stroke="#5a7d3c" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="210" y="182" font-size="16" font-weight="bold" fill="#5a7d3c" text-anchor="middle" dominant-baseline="middle">Пайтон бере найближчу поділку</text>
+</svg>
