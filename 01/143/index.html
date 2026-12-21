@@ -668,12 +668,12 @@
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        * Обмеження дробів
+        ⭐ Обмеження дробів
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="* Обмеження дробів">
+    <nav class="md-nav" aria-label="⭐ Обмеження дробів">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -849,14 +849,14 @@
 </span></code></pre></div>
 </details>
 <h3 id="_3">Крапка, а не кома</h3>
-<p>У школі часто пишуть дроби з комою: <code>3,5</code>. А в Пайтоні, як і в англійській мові, дроби пишуть <mark>з крапкою</mark>: <code>3.5</code>.</p>
+<p>У школі часто пишуть дроби з комою: <code>3,5</code>. А в Пайтоні, як і в англійській мові, дроби пишуть з крапкою: <code>3.5</code>.</p>
 <details class="bug" open="open">
 <summary>Кома замість крапки</summary>
 <p></p><div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">print</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="mi">5</span><span class="p">)</span>
 </span></code></pre></div>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>3 5
 </span></code></pre></div>
-Пайтон не сварився, але побачив <mark>два окремі числа</mark>: <code>3</code> і <code>5</code>. Кома для нього - це розділювач, а не частина числа.<p></p>
+Пайтон не сварився, але побачив два окремі числа: <code>3</code> і <code>5</code>. Кома для нього - це розділювач, а не частина числа.<p></p>
 </details>
 <details class="example" open="open">
 <summary>Пишемо з крапкою</summary>
@@ -866,7 +866,7 @@
 </span></code></pre></div><p></p>
 </details>
 <h3 id="7-70-"><code>7</code> і <code>7.0</code> - різні числа?</h3>
-<p>Для нас <code>7</code> і <code>7.0</code> - одне й те саме. А для Пайтона це <mark>різні типи</mark>.</p>
+<p>Для нас <code>7</code> і <code>7.0</code> - одне й те саме. А для Пайтона це різні типи.</p>
 <div class="admonition abstract">
 <p class="admonition-title">Приклад</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">print</span><span class="p">(</span><span class="mi">7</span><span class="p">)</span>
@@ -920,7 +920,7 @@
 </span></code></pre></div>
 </details>
 <div class="admonition note">
-<p>Якщо в прикладі є <mark>хоч один дріб</mark> - відповідь теж буде дробом. А ділення <code>/</code> завжди дає дріб, навіть з цілими числами.</p>
+<p>Якщо в прикладі є хоч один дріб - відповідь теж буде дробом. А ділення <code>/</code> завжди дає дріб, навіть з цілими числами.</p>
 </div>
 <h3 id="2">2. Перетворювати текст на дріб</h3>
 <p><code>int()</code> перетворює текст на ціле число. Для дробів є схожий помічник - <code>float()</code>.</p>
@@ -948,7 +948,7 @@
 </span></code></pre></div>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>ValueError: invalid literal for int() with base 10: '3.5'
 </span></code></pre></div>
-Пайтон каже: "Я <mark>не бачу тут цілого числа</mark>". Крапка для <code>int()</code> - чужий символ.<p></p>
+Пайтон каже: "Я не бачу тут цілого числа". Крапка для <code>int()</code> - чужий символ.<p></p>
 </details>
 <h3 id="3">3. Перетворювати ціле на дріб і дріб на ціле</h3>
 <div class="admonition abstract">
@@ -959,7 +959,7 @@
 </span></code></pre></div>
 <ol>
 <li>ціле число стає дробом - з'являється <code>.0</code></li>
-<li><code>int()</code> <mark>не округлює</mark>, а просто <ins>відрізає</ins> все після крапки</li>
+<li><code>int()</code> не округлює, а просто <ins>відрізає</ins> все після крапки</li>
 <li>з від'ємними так само: відрізали <code>.9</code> - лишилось <code>-3</code></li>
 </ol>
 </div>
@@ -982,7 +982,7 @@
 </span></code></pre></div>
 <ol>
 <li><code>3.9</code> ближче до <code>4</code>, ніж до <code>3</code></li>
-<li>залишаємо <mark>дві цифри</mark> після крапки</li>
+<li>залишаємо дві цифри після крапки</li>
 </ol>
 </div>
 <details class="quote">
@@ -992,16 +992,16 @@
 </span></code></pre></div>
 </details>
 <div class="admonition note">
-<p>Якщо число рівно посередині, як <code>2.5</code>, Пайтон округлює до <mark>парного</mark>: <code>round(2.5)</code> дасть <code>2</code>, а <code>round(3.5)</code> - <code>4</code>.</p>
+<p>Якщо число рівно посередині, як <code>2.5</code>, Пайтон округлює до парного: <code>round(2.5)</code> дасть <code>2</code>, а <code>round(3.5)</code> - <code>4</code>.</p>
 </div>
-<h2 id="_5">* Обмеження дробів</h2>
+<h2 id="_5">⭐ Обмеження дробів</h2>
 <div class="admonition note">
-<p><strong>*</strong> Розділ підвищеної складності. Його можна пропустити й повернутися пізніше.</p>
+<p>⭐ Розділ підвищеної складності. Його можна пропустити й повернутися пізніше.</p>
 </div>
-<p>Цілі числа у Пайтоні можуть бути скільки завгодно великі. А з дробами інакше: у них <mark>обмежена точність</mark>. Ось що це означає.</p>
+<p>Цілі числа у Пайтоні можуть бути скільки завгодно великі. А з дробами інакше: у них обмежена точність. Ось що це означає.</p>
 <h3 id="1_1">1. Нескінченні дроби обрізаються</h3>
 <p>Спробуйте на аркуші записати <code>1 / 3</code> десятковим дробом: <code>0.33333...</code> - трійок буде нескінченно багато, і рано чи пізно закінчиться папір <img alt="📄" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4c4.svg" title=":page_facing_up:">.</p>
-<p>У Пайтона теж є свій "папір" - він пам'ятає <mark>приблизно 16-17 цифр</mark>, а решту відкидає.</p>
+<p>У Пайтона теж є свій "папір" - він пам'ятає приблизно 16-17 цифр, а решту відкидає.</p>
 <div class="admonition abstract">
 <p class="admonition-title">Приклад</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="nb">print</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="mi">3</span><span class="p">)</span>
@@ -1020,9 +1020,9 @@
 </span></code></pre></div>
 </details>
 <h3 id="2-01-01-01-03">2. <code>0.1 + 0.1 + 0.1</code> - це не зовсім <code>0.3</code></h3>
-<p>Уявіть, що комп'ютер записує дроби на своїй лінійці <img alt="📏" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4cf.svg" title=":straight_ruler:">. Поділки на ній дуже-дуже дрібні, але <mark>не на кожне число</mark> є своя поділка.</p>
+<p>Уявіть, що комп'ютер записує дроби на своїй лінійці <img alt="📏" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4cf.svg" title=":straight_ruler:">. Поділки на ній дуже-дуже дрібні, але не на кожне число є своя поділка.</p>
 <p>Комп'ютер рахує не десятками, як ми, а двійками (<code>0</code> і <code>1</code>). </p>
-<p>Тому навіть простий дріб <code>0.1</code> для нього у двійковій системі - як <code>1 / 3</code> для нас: <em>нескінченний</em>. Точно на поділку він не потрапляє, і Пайтон бере <mark>найближчу</mark>.</p>
+<p>Тому навіть простий дріб <code>0.1</code> для нього у двійковій системі - як <code>1 / 3</code> для нас: <em>нескінченний</em>. Точно на поділку він не потрапляє, і Пайтон бере найближчу.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/143_float_ruler.svg" data-desc-position="bottom"><img alt="Лінійка з поділками: число 0.1 потрапляє між поділками, тому Пайтон бере найближчу поділку, і виникає крихітна похибка" src="../../assets/images/143_float_ruler.svg"></a></p>
 <p>Одна така похибка непомітна. Але коли дробів багато, крихітні похибки складаються.</p>
 <p>Покладемо в скарбничку <img alt="💰" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4b0.svg" title=":moneybag:"> тричі по 10 копійок, тобто по <code>0.1</code> гривні.</p>
@@ -1033,7 +1033,7 @@
 </span></code></pre></div>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>0.30000000000000004
 </span></code></pre></div>
-Пайтон не зламався - він просто склав три "найближчі поділки", і їхні похибки <mark>склалися</mark> в помітну крихту.<p></p>
+Пайтон не зламався - він просто склав три "найближчі поділки", і їхні похибки склалися в помітну крихту.<p></p>
 </details>
 <details class="example" open="open">
 <summary>Округлюємо до копійок за допомогою <code>round()</code></summary>
@@ -1052,7 +1052,7 @@
 </span></code></pre></div><p></p>
 </details>
 <div class="admonition note">
-<p>В таких випадках гроші краще рахувати <mark>у копійках</mark>, цілими числами <code>int</code>. Тоді жодна копійка не загубиться.</p>
+<p>В таких випадках гроші краще рахувати у копійках, цілими числами <code>int</code>. Тоді жодна копійка не загубиться.</p>
 </div>
 <h3 id="3_1">3. Великі дроби гублять цифри</h3>
 <p>Уявіть калькулятор з вузеньким екраном: довге число на ньому не вміщується, і останні цифри просто зникають. У дробу <code>float</code> такий самий "екран" - ті самі 16-17 цифр.</p>
@@ -1075,7 +1075,7 @@
 </div><p></p>
 <ol>
 <li>ціле число точне - наша одиничка на місці</li>
-<li><code>1e+16</code> - так Пайтон коротко записує великі дроби: одиниця і 16 нулів. А наша одиничка <mark>загубилась</mark> - на "екрані" для неї забракло місця</li>
+<li><code>1e+16</code> - так Пайтон коротко записує великі дроби: одиниця і 16 нулів. А наша одиничка загубилась - на "екрані" для неї забракло місця</li>
 </ol>
 </details>
 <h3 id="4_1">4. Занадто великий дріб</h3>
@@ -1086,7 +1086,7 @@
 </span></code></pre></div>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>OverflowError: int too large to convert to float
 </span></code></pre></div>
-Пайтон каже: "Ціле число <mark>завелике</mark>, щоб перетворити його на дріб".<p></p>
+Пайтон каже: "Ціле число завелике, щоб перетворити його на дріб".<p></p>
 </details>
 <hr>
 <h2 id="_6">Підсумок</h2>
@@ -1098,8 +1098,8 @@
 <li><code>+</code> <code>-</code> <code>*</code> <code>/</code> <code>**</code> працюють так само, як з цілими; є хоч один дріб - відповідь теж дріб</li>
 <li><code>float("3.5")</code> перетворює текст на дріб, <code>float(5)</code> - ціле на дріб</li>
 <li><code>int(3.9)</code> відрізає дробову частину (<code>3</code>), а <code>round(3.9)</code> - округлює (<code>4</code>)</li>
-<li><strong>*</strong> точність обмежена: приблизно 16-17 цифр, решта губиться</li>
-<li><strong>*</strong> дроби бувають неточні: <code>0.1 + 0.1 + 0.1</code> дає <code>0.30000000000000004</code></li>
+<li>⭐ точність обмежена: приблизно 16-17 цифр, решта губиться</li>
+<li>⭐ дроби бувають неточні: <code>0.1 + 0.1 + 0.1</code> дає <code>0.30000000000000004</code></li>
 </ul>
 </div>
 
